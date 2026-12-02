@@ -3,7 +3,6 @@ title = "Road to Damascus"
 description = "Beirut to Damascus, 2023 — Levantine heritage read in infrared, between what survived and what was destroyed on camera."
 date = 2023-03-19
 weight = 10
-path = "/research-archives/road-to-damascus/"
 aliases = ["/stories/road-to-damascus/"]
 
 [extra]

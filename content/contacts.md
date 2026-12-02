@@ -1,7 +1,6 @@
 +++
 title = "Contacts"
 description = "Direct email for research, editorial, exhibition, and institutional inquiries, plus verified public channels."
-path = "/contacts/"
 aliases = ["/contact/", "/book-a-shoot/"]
 template = "contacts.html"
 +++

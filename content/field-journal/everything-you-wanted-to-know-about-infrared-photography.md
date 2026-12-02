@@ -2,7 +2,6 @@
 title = "Everything You Wanted to Know About Infrared Photography (and Were Afraid to Ask)"
 description = "Three myths, one question about physics, and one uneasy suspicion about the law — answered once from years of teaching infrared photography."
 date = 2026-11-27
-path = "/field-journal/everything-you-wanted-to-know-about-infrared-photography/"
 
 [extra]
 category = "Methods"

@@ -1,7 +1,6 @@
 +++
 title = "Bibliography"
 description = "Structured bibliography of infrared photography (1800–2026): 194 verified primary scientific papers, technical manuals, photobooks, digital guides, AI research, and theoretical works formatted under GOST R 7.0.100–2018."
-path = "/bibliography/"
 template = "bibliography.html"
 
 [extra]

@@ -3,7 +3,6 @@ title = "Where the Living Remember the Dead"
 description = "The Valley of the Kings as a working site — archaeologists and fellaheen keeping a passage open between the living and those who went before, seen in infrared."
 date = 2023-01-22
 weight = 40
-path = "/research-archives/valley-of-kings/"
 aliases = ["/stories/valley-of-kings/"]
 
 [extra]

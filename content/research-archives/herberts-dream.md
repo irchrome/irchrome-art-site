@@ -3,7 +3,6 @@ title = "Herbert’s Dream"
 description = "Dune read through the invisible spectrum — heroes, resource wars and the litany against fear, staged in the Sarykum dunes and Sulak canyon of Dagestan."
 date = 2024-04-24
 weight = 70
-path = "/research-archives/herberts-dream/"
 aliases = ["/stories/herberts-dream/"]
 
 [extra]

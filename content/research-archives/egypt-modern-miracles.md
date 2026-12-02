@@ -3,7 +3,6 @@ title = "Egypt — Modern Miracles"
 description = "Pyramids aligned to stars, temples calculated to the day, an afterlife mapped with such precision a soul could navigate it from memory — read in infrared."
 date = 2023-01-25
 weight = 80
-path = "/research-archives/egypt-modern-miracles/"
 aliases = ["/stories/egypt-modern-miracles/"]
 
 [extra]

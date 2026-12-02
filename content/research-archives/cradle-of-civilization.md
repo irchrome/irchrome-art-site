@@ -3,7 +3,6 @@ title = "The Cradle of Civilization"
 description = "Three hills where a beginning was excavated, invented, or simply walked away from — Neolithic Çatalhöyük, nine-layered Troy, and Urartian Erebuni."
 date = 2025-10-11
 weight = 30
-path = "/research-archives/cradle-of-civilization/"
 aliases = ["/stories/cradle-of-civilization/", "/ircheology-chapter-i/"]
 
 [extra]

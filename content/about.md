@@ -1,7 +1,6 @@
 +++
 title = "About"
 description = "The Mastery of the Visible and Invisible — biography, extended-spectrum method, and equipment of Alexandr Korolev."
-path = "/about/"
 template = "about.html"
 
 [[extra.blocks]]

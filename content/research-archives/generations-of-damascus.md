@@ -3,7 +3,6 @@ title = "Generations of Damascus"
 description = "Damascus in infrared, 2023 — childhood, working age and old age, three passes through the same streets."
 date = 2023-03-22
 weight = 20
-path = "/research-archives/generations-of-damascus/"
 aliases = ["/stories/generations-of-damascus/"]
 
 [extra]

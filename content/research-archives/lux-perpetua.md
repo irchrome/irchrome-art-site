@@ -3,7 +3,6 @@ title = "Lux Perpetua"
 description = "An infrared camera inside the temple ritual — candle heat on the faces of the praying, the light the Requiem promised and the eye was never meant to see."
 date = 2025-05-01
 weight = 50
-path = "/research-archives/lux-perpetua/"
 aliases = ["/stories/lux-perpetua/", "/research-archives-lux-perpetua/"]
 
 [extra]

@@ -3,7 +3,6 @@ title = "Corvus Mechanicus"
 description = "Thirteen ravens from a Bangkok park — and a word that, in Russian, has never meant only a bird."
 date = 2026-01-15
 weight = 60
-path = "/research-archives/corvus-mechanicus/"
 aliases = ["/stories/corvus-mechanicus/", "/typology-of-black-raven/"]
 
 [extra]
